@@ -1,3 +1,4 @@
+// teste do modulo
 import {Cliente,Telefone,Endereco,Empresa} from '../ri4/index.js'
 
 // criando os clientes
