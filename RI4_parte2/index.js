@@ -1,4 +1,4 @@
-import {Cliente,Telefone,Endereco,Empresa} from 'ri4'
+import {Cliente,Telefone,Endereco,Empresa} from '../ri4/index.js'
 
 // criando os clientes
 let end_cli1 = new Endereco('SP', 'São José dos Campo','Avenida Rui Barbosa','70')
